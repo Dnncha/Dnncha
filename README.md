@@ -2,7 +2,7 @@
 
 I build open-source bioinformatics tools and investigate the code behind scientific results, based in Ireland.
 
-[X / @dnncha](https://x.com/dnncha) · [Notchbird](https://notchbird.com/)
+[X / @dnncha](https://x.com/dnncha)
 
 ## Bioinformatics software
 
